@@ -25,6 +25,7 @@ DIY Stream Deck-style macro pad with a mini LCD under each key (ESP32-S3, ST7789
 ## Documentation
 
 - [Étape 1 – Composants](docs/01-composants.md)
+- [Concept 3D interactif](docs/concept-3d.html) (à ouvrir dans un navigateur)
 
 ## Licence
 
